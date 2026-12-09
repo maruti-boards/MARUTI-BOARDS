@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f4ef">
+  <meta name="description" content="Explore plywood, boards and interior materials from Maruti Boards. Ask about availability and request the right boards for your project.">
+  <title>Maruti Boards | Materials made for better spaces</title>
+  <link rel="icon" href="/brand-logo.jpeg">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/customer.css">
+  <script src="/i18n.js" defer></script>
+  <script src="/customer.js" defer></script>
+</head>
+<body>
+  <div class="announcement"><span class="announce-dot"></span> Thoughtful materials. Dependable guidance.</div>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Maruti Boards home">
+      <span class="brand-mark"><img src="/brand-logo.jpeg" alt="Maruti Boards logo"></span>
+      <span class="brand-copy"><strong id="brand-name">MARUTI BOARDS</strong><small>PLYWOOD · BOARDS · SURFACES</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#catalogue">Catalogue</a><a href="#about">Our story</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <label class="language-control"><span class="sr-only">Language</span><select data-language-switch aria-label="Choose language"><option value="en">English</option><option value="hi">हिन्दी</option></select></label>
+      <a class="button button-soft account-link" id="account-link" href="/account">Sign in</a>
+      <button class="button button-dark cart-open" type="button"><span class="cart-icon">▤</span><span>My selection</span><span class="cart-count" id="cart-count">0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-grain"></div>
+      <div class="hero-copy">
+        <div class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> YOUR MATERIALS, MADE SIMPLE</div>
+        <h1>Build a space<br>that feels <em>like yours.</em></h1>
+        <p>Find the right boards for the way you live, work and create. Explore our range, then talk to us about what your project needs.</p>
+        <div class="hero-actions"><a class="button button-gold" href="#catalogue">Explore our boards <span>↘</span></a><a class="hero-contact" href="#contact"><span class="contact-mark">↗</span> Speak with our team</a></div>
+        <div class="hero-proof"><span class="proof-line"></span><span>Chosen with care. Supplied with confidence.</span></div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of layered wood boards">
+        <div class="art-label"><span class="art-label-dot"></span> MATERIALS FOR EVERY IDEA</div>
+        <div class="board board-back"></div><div class="board board-mid"></div><div class="board board-front"><span>MB</span></div>
+        <div class="art-note"><span class="art-note-rule"></span><span>Layers of<br>possibility</span></div>
+        <div class="art-index">01 <span>/</span> 03</div>
+      </div>
+      <div class="hero-bottom"><span>01 / PLYWOOD & BOARDS</span><span>CRAFTED FOR EVERYDAY LIVING <b>✳</b></span></div>
+    </section>
+
+    <section class="trust-strip" aria-label="Our promise">
+      <div><span class="trust-number">01</span><span><strong>Made for real projects</strong><small>Reliable boards for every room</small></span></div>
+      <div><span class="trust-number">02</span><span><strong>A range that makes sense</strong><small>Find the right fit, without the guesswork</small></span></div>
+      <div><span class="trust-number">03</span><span><strong>People who can help</strong><small>Friendly guidance from enquiry to pickup</small></span></div>
+    </section>
+
+    <section class="catalogue section-wrap" id="catalogue">
+      <div class="section-heading">
+        <div><div class="eyebrow"><span class="eyebrow-line"></span> THE COLLECTION</div><h2>Find your <em>foundation.</em></h2></div>
+        <p>Browse boards by type or search for the material you have in mind.</p>
+      </div>
+      <div class="catalogue-controls">
+        <label class="search-box"><span aria-hidden="true">⌕</span><input id="search-input" type="search" placeholder="Search boards, brands, details…" autocomplete="off"><kbd>⌘ K</kbd></label>
+        <div class="view-toggle" aria-label="Catalogue view"><button class="view-button active" aria-label="Grid view" type="button">▦</button><button class="view-button" aria-label="List view" type="button">☰</button></div>
+      </div>
+      <div class="category-row" id="category-filters"></div>
+      <div class="catalogue-meta"><span id="results-label">Explore our range</span><span class="sort-label">CURATED FOR YOUR PROJECT</span></div>
+      <div class="product-grid" id="product-grid"></div>
+      <div class="catalogue-empty hidden" id="empty-state"><span class="empty-icon">⌕</span><h3>No boards found</h3><p>Try a different search or category.</p><button class="text-button" id="clear-filters" type="button">Clear filters <span>↗</span></button></div>
+    </section>
+
+    <section class="feature-band">
+      <div class="feature-art"><div class="feature-swatch swatch-one"></div><div class="feature-swatch swatch-two"></div><div class="feature-swatch swatch-three"></div><span class="swatch-caption">NATURAL GRAIN · TIMELESS FINISH</span></div>
+      <div class="feature-copy"><div class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> GOOD MATERIALS CHANGE EVERYTHING</div><h2>Start with the<br>right <em>material.</em></h2><p>From a single shelf to an entire home, the right board makes all the difference. Tell us what you’re building and we’ll help you find a good place to start.</p><a class="button button-gold" href="#contact">Let’s talk about your project <span>↗</span></a></div>
+    </section>
+
+    <section class="about-section section-wrap" id="about">
+      <div class="about-aside"><div class="eyebrow"><span class="eyebrow-line"></span> A LITTLE ABOUT US</div><div class="about-stamp"><img src="/brand-logo.jpeg" alt="" loading="lazy"><span>BUILT ON<br>GOOD GRAIN</span></div></div>
+      <div class="about-main"><h2>Good spaces begin<br>with <em>good choices.</em></h2><p id="about-copy">Quality boards and dependable guidance for your next project.</p><div class="about-values"><div><span>01</span><strong>Quality you can build on</strong></div><div><span>02</span><strong>Advice that starts with listening</strong></div><div><span>03</span><strong>Materials for every kind of idea</strong></div></div></div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-inner">
+        <div><div class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> LET'S MAKE A START</div><h2>Have a project<br>in <em>mind?</em></h2><p>Tell us what you’re looking for. We’ll help you find the right boards and check what’s available.</p></div>
+        <div class="contact-card"><span class="contact-card-kicker">WE’RE HERE TO HELP</span><strong id="contact-address">Contact details will appear here.</strong><div class="contact-card-actions"><a id="call-link" class="contact-link hidden" href="#"><span>☎</span> <span class="contact-number"></span></a><a id="call-link-2" class="contact-link hidden" href="#"><span>☎</span> <span class="contact-number"></span></a><a id="whatsapp-link" class="contact-link hidden" href="#" target="_blank" rel="noreferrer"><span>◉</span> WhatsApp</a><a id="map-link" class="contact-link hidden" href="#" target="_blank" rel="noreferrer"><span>↗</span> Find us</a></div><span class="contact-card-foot">SHARE YOUR SELECTION · GET A PERSONAL RESPONSE</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="footer-brand" href="#"><img src="/brand-logo.jpeg" alt=""><span><strong id="footer-brand-name">MARUTI BOARDS</strong><small>Materials made for better spaces.</small></span></a><span class="footer-note">A BETTER FOUNDATION FOR WHAT’S NEXT.</span><div class="footer-bottom"><span>© <span id="year"></span> Maruti Boards</span><span>PLYWOOD · BOARDS · SURFACES</span><button id="privacy-open" type="button">Privacy</button></div></footer>
+
+  <div class="overlay hidden" id="detail-overlay" role="dialog" aria-modal="true" aria-labelledby="detail-title"><div class="detail-panel"><button class="icon-close" data-close="detail-overlay" aria-label="Close details">×</button><div id="detail-content"></div></div></div>
+  <div class="overlay hidden" id="cart-overlay" role="dialog" aria-modal="true" aria-labelledby="cart-title"><div class="cart-panel"><div class="panel-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> YOUR PROJECT LIST</div><h2 id="cart-title">My <em>selection.</em></h2></div><button class="icon-close" data-close="cart-overlay" aria-label="Close selection">×</button></div><div id="cart-content"></div></div></div>
+  <div class="overlay hidden" id="success-overlay" role="dialog" aria-modal="true" aria-labelledby="success-title"><div class="success-panel"><button class="icon-close" data-close="success-overlay" aria-label="Close confirmation">×</button><div id="success-content"></div></div></div>
+  <div class="overlay hidden" id="privacy-overlay" role="dialog" aria-modal="true"><div class="privacy-panel"><button class="icon-close" data-close="privacy-overlay" aria-label="Close privacy note">×</button><div class="eyebrow"><span class="eyebrow-line"></span> YOUR PRIVACY</div><h2>We keep it <em>simple.</em></h2><p>Your account details and project location are stored with your enquiry so the shop team can respond. They are only shown in the private admin panel and are not included in the public catalogue.</p><button class="button button-dark" data-close="privacy-overlay" type="button">Understood</button></div></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
